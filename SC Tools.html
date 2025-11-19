@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SC Tools</title>
+    <style>
+        /* Allgemeines Styling für den gesamten Body */
+        body {
+            font-family: 'Roboto', Arial, sans-serif;
+            background-color: #8dc4ff; /* Helles Blau */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #0e7cc5;
+        }
+
+        /* Styling für das Menü */
+        .menu {
+            background-color: #3498db; /* Blau */
+            color: white;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            width: 350px;
+            text-align: center;
+        }
+
+        /* Titel Styling */
+        .menu h1 {
+            font-size: 36px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+        }
+
+        /* Container für die Buttons */
+        .button-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* Styling für die Buttons */
+        .button-container button {
+            background-color: #006eb8; /* Dunkelblau */
+            border: none;
+            color: white;
+            padding: 15px;
+            font-size: 18px;
+            font-weight: 500;
+            text-align: left;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Hover-Effekt für die Buttons */
+        .button-container button:hover {
+            background-color: #1d2d44; /* Noch dunkleres Blau */
+            transform: translateX(10px);
+        }
+
+        /* Fokus-Effekt für die Buttons */
+        .button-container button:focus {
+            outline: none;
+            background-color: #1a2634; /* Noch dunkleres Blau */
+        }
+
+        /* Responsive Design für kleinere Bildschirme */
+        @media (max-width: 600px) {
+            .menu {
+                width: 90%;
+                padding: 30px;
+            }
+
+            .button-container button {
+                font-size: 16px;
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu">
+        <h1>Tools</h1>
+        <div class="button-container">
+            <button onclick="window.open('https://robertsspaceindustries.com/', '_blank')">RSI</button>
+            <button onclick="window.open('https://www.erkul.games/live/calculator', '_blank')">Erkul</button>
+            <button onclick="window.open('https://regolith.rocks/', '_blank')">Regolith</button>
+            <button onclick="window.open('https://uexcorp.space/', '_blank')">UEX</button>
+            <button onclick="window.open('https://sc-trade.tools/home', '_blank')">SC Trade Tools</button>
+            <button onclick="window.open('https://finder.cstone.space/', '_blank')">Itemfinder</button>
+        </div>
+    </div>
+</body>
+</html>
